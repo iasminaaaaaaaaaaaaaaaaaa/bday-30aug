@@ -1,0 +1,147 @@
+body.page1-bg{
+   background: url(Particle.gif);
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-position: center;
+   background-attachment: fixed;
+   margin: 0;
+   min-height: 100vh;
+   color: white;
+}
+
+#page1,
+#page2 {
+    min-height: 100vh;
+}
+
+#page2 {
+    display: none;
+}
+
+#Disco {
+    width: 200px;
+    position: absolute;
+    left: 50%;
+    top: -300px;
+    transform: translateX(-50%);
+    z-index: 10;
+    transition: top 1.8s ease-out;
+}
+
+#Disco.show {
+    top: 50px;
+}
+
+#enter {
+    position: relative;
+    z-index: 20;
+    margin: 20px auto;
+    display: block;
+    cursor: pointer;
+}
+
+#frame {
+    width: 300px;
+    cursor: pointer;
+}
+
+#curveText {
+    display: block;
+    width: 500px;
+    height: 200px;
+    margin: 180px auto 0;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+body.reveal-text #curveText {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#curveText text {
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    font-size: 40px;
+    stroke: white;
+    stroke-width: 2px;
+    fill: transparent;
+    stroke-dasharray: 500;
+    stroke-dashoffset: 500;
+}
+
+body.reveal-text #curveText text {
+    fill: white;
+    stroke-dashoffset: 0;
+    transition: fill 0.4s ease 0.7s, stroke-dashoffset 1.5s ease 0.2s;
+}
+
+
+
+#memorySlide {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 80px auto 40px;
+    width: 520px;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    opacity: 0;
+    transform: translateX(-200px);
+    transition: opacity 0.9s ease, transform 0.9s ease;
+    pointer-events: none;
+}
+
+body.reveal-text #memorySlide {
+    opacity: 1;
+    transform: translateX(0);
+    pointer-events: auto;
+}
+
+#slideImage {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid white;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+#slideText {
+    color: white;
+    font-size: 28px;
+    background: rgba(0, 0, 0, 0.5);
+    display: inline-block;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+
+body.page2-bg{
+    background: url("train_ride.gif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center; 
+    
+}
+
+
+.fade-img {
+    opacity: 0;
+    transition: opacity 2s ease;
+}
+
+.fade-img.show{
+    opacity: 1;
+}
+
+
+.myText {
+    font-size: 18px;
+    font-weight: normal;
+    max-width: 900px;
+    max-height: 180px;
+    overflow: auto;
+    background: rgba(0,0,0,0.45);
+    padding: 12px;
+    border-radius: 8px;
+}
