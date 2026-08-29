@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bday!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page1-bg">
+    <div id="page1">
+        <img id="Disco" src="Disco.gif" alt="Disco ball">
+
+        <button id="enter">ENTER THE DISCO</button>
+
+        <svg id="curveText" width="500" height="200" viewBox="0 0 500 200" aria-label="Happy Birthday!">
+            <defs>
+                <path id="curve" d="M 50 150 Q 250 30 450 150" />
+            </defs>
+
+            <text>
+                <textPath href="#curve" startOffset="50%" text-anchor="middle">Happy Birthday!</textPath>
+            </text>
+        </svg>
+
+        <div class="slide" id="memorySlide">
+            <img id="slideImage" src="first.jpeg" alt="Memory photo">
+            <div id="slideText">the best girl</div>
+        </div>
+    </div>
+
+    <div id="page2" style="display:none;">
+    <h1>Hey there Bianca....</h1>
+    <p class="myText">Another time that i get to be here ... digitally at least , i have so much to say a simple letter will never be enough fot that. I want to say that i love evry time that you send me things even if i cant open them in public or cant respond to them properly. I like that you think of me, it means a lot.... and i have to point out and remind you even that i am here for you , that i love and tresure you. And to top that i miss you, call that longing heh.... back to it tho , i  want to say that i hope that every  time you think of me you smile and each time you wake up to a better day. And hey there Bibi ..remember when i said i will come to you ? i still hold onto that promise. Happy birthday my dearest friend.</p>
+
+    <img src="wanna3.jpg" class="fade-img" id="wanna3" alt="wanna3">
+    <img src="wanna1.jpg" class="fade-img" id="wanna1" alt="wanna1">
+    <img src="wanna2.jpg" class="fade-img" id="wanna2" alt="wanna2">
+    <img src="wanna4.jpg" class="fade-img" id="wanna4" alt="wanna4">
+    <img src="wanna5.jpg" class="fade-img" id="wanna5" alt="wanna5">
+</div>
+
+
+    <audio id="music" src="music.wav" preload="auto"></audio>
+    <audio id="music2" src="music2.mp3" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
